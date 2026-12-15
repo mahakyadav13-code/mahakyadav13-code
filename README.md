@@ -1,222 +1,560 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,18,24,30&height=300&section=header&text=Hi%20👋%2C%20I'm%20Mahak%20Yadav&fontSize=52&animation=twinkling&fontAlignY=40&desc=AI%2FML%20Engineer%20%E2%80%A2%20Generative%20AI%20%E2%80%A2%20Smart%20Systems&descAlignY=62&descSize=20&fontColor=fff" width="100%" />
-</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=140&section=header&text=Mahak%20Yadav&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%20%2F%20ML%20Engineer%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20Researcher&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1200&color=F472B6&center=true&vCenter=true&width=750&lines=Building+AI-Powered+Cybersecurity+Systems;ML+Engineer+%7C+Researcher+%7C+Full+Stack+Builder;Turning+Data+into+Products+%F0%9F%8C%B8;IILM+University+%7C+B.Tech+CSE+(AI%2FML)+%7C+2027" alt="Typing SVG" />
+  </a>
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&random=false&width=700&lines=🌱+Building+AI-Powered+Smart+Agriculture+Systems;🧠+Generative+AI+%7C+LLMs+%7C+Prompt+Engineering;🚗+Deep+Learning+for+Driver+Safety+Systems;🤖+CNN+%7C+LSTM+%7C+TensorFlow+%7C+Keras+%7C+OpenCV;🎓+B.Tech+CSE+(AI%2FML)+%40+IILM+University)](https://git.io/typing-svg)
-
-</div>
-
-<div align="center">
 <br/>
-<a href="https://github.com/mahakyadav13-code">
-  <img src="https://komarev.com/ghpvc/?username=mahakyadav13-code&label=Profile%20views&color=38BDF8&style=flat-square"/>
-</a>
-<a href="https://github.com/mahakyadav13-code?tab=followers">
-  <img src="https://img.shields.io/github/followers/mahakyadav13-code?label=Followers&style=flat-square&color=38BDF8&labelColor=0D1117"/>
-</a>
-<a href="https://www.linkedin.com/in/mahak-yadav-59369a2a7/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-38BDF8?style=flat-square&logo=linkedin&logoColor=white&labelColor=0D1117"/>
-</a>
-<a href="https://leetcode.com/u/mahakyadav13/">
-  <img src="https://img.shields.io/badge/LeetCode-mahakyadav13-FFA116?style=flat-square&logo=leetcode&logoColor=white&labelColor=0D1117"/>
-</a>
-</div>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/B.Tech%20CSE%20(AI%2FML)-IILM%20University-BE185D?style=flat-square&logoColor=white&labelColor=2a0a1a" />
+  <img src="https://img.shields.io/badge/Class%20of-2027-DB2777?style=flat-square&labelColor=2a0a1a" />
+  <img src="https://img.shields.io/badge/📍%20Greater%20Noida-Uttar%20Pradesh%2C%20India-9D174D?style=flat-square&labelColor=2a0a1a" />
+  <img src="https://img.shields.io/badge/Status-Open%20To%20Opportunities-22c55e?style=flat-square&labelColor=2a0a1a" />
+</p>
+
+<p align="center">
+  <a href="mailto:YOUR-EMAIL@example.com">
+    <img src="https://img.shields.io/badge/Gmail-Say%20Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=2a0a1a" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=2a0a1a" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/mahakyadav13-code" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-mahakyadav13--code-BE185D?style=for-the-badge&logo=github&logoColor=white&labelColor=2a0a1a" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=mahakyadav13-code&style=for-the-badge&color=BE185D&label=PROFILE+VIEWS&abbreviated=true" />
+  &nbsp;
+  <img src="https://img.shields.io/github/followers/mahakyadav13-code?style=for-the-badge&color=DB2777&label=FOLLOWERS&labelColor=2a0a1a" />
+</p>
+
+<br/>
 
 ---
 
-## 🧬 About Me
+<br/>
 
-```python
-class MahakYadav:
-    def __init__(self):
-        self.name        = "Mahak Yadav"
-        self.role        = "AI/ML Engineer & Frontend Developer"
-        self.location    = "Greater Noida, Delhi NCR, India 🇮🇳"
-        self.education   = "B.Tech CSE (AI/ML) @ IILM University (2023–2027) | CGPA: 9.26"
-        self.github      = "https://github.com/mahakyadav13-code"
-        self.linkedin    = "https://linkedin.com/in/mahak-yadav-59369a2a7"
-        self.leetcode    = "https://leetcode.com/u/mahakyadav13/"
+## 〔 01 〕&nbsp; About Me
 
-        self.currently_working_on = [
-            "AI & IoT based Smart Agriculture Advisory Systems",
-            "Generative AI applications with LLMs & Vertex AI",
-            "Deep Learning for real-time driver safety",
-        ]
-        self.currently_learning = [
-            "Advanced Prompt Engineering & Generative AI tools",
-            "Full-Stack Web Development with Firebase",
-            "System Design for scalable AI applications",
-        ]
-        self.achievements = [
-            "🥇 Rank 1 — Online Screening Round, Innovative Bharat Hackathon",
-            "🚀 Representative — Sonipat Startup Summit 4.0, AIC IIT Delhi",
-            "🛰️ Participant — Bharatiya Antariksh Hackathon 2025 (Team AstroYodha)",
-        ]
-        self.fun_fact = "I taught a machine to detect driver fatigue before I could detect my own 😅🚗"
+<table>
+<tr>
+<td width="55%">
 
-    def daily_routine(self):
-        return ["☕ Coffee", "🧠 Model Training", "🌾 Build AgriTech", "📊 Practice DSA", "🔁 Repeat"]
+```yaml
+identity:
+  name: Mahak Yadav
+  role: AI/ML Engineer & Cybersecurity Researcher
+  university: IILM University, Greater Noida
+  degree: B.Tech CSE — AI/ML Specialization
+  year: Final Year (Class of 2027)
+  location: Greater Noida, Uttar Pradesh, India
 
-    def __str__(self):
-        return "Building intelligent, human-centered AI systems — one model at a time 🚀"
+focus:
+  - AI for cybersecurity (fraud, intrusion, forensics)
+  - End-to-end ML systems (train → serve → deploy)
+  - RAG pipelines & NLP
+  - Full stack web applications (React + Node + FastAPI)
 
-me = MahakYadav()
-print(me)
+open_to:
+  - AI/ML Engineering Internships & Roles
+  - Cybersecurity + ML Projects
+  - Research Collaboration
+  - Open Source Collaboration
 ```
 
+</td>
+<td width="45%" align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahakyadav13-code&layout=donut&theme=radical&hide_border=true&bg_color=0D1117&title_color=F472B6&text_color=FBCFE8&langs_count=6" width="100%" />
+
+</td>
+</tr>
+</table>
+
+<br/>
+
 ---
 
-## 🛠️ Tech Arsenal
+<br/>
+
+## 〔 02 〕&nbsp; Tech Arsenal
+
+<h4 align="center">── Languages ──</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,javascript,java,cpp,html,css&theme=dark&perline=6" />
+</p>
+
+<h4 align="center">── Frontend ──</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,tailwind&theme=dark&perline=6" />
+</p>
+
+<h4 align="center">── Backend & Databases ──</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,spring,mongodb&theme=dark&perline=6" />
+</p>
+
+<h4 align="center">── AI / ML ──</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=sklearn&theme=dark&perline=6" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Random%20Forest-BE185D?style=for-the-badge&logoColor=white&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/XGBoost-DB2777?style=for-the-badge&logoColor=white&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/SHAP-9D174D?style=for-the-badge&logoColor=white&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/NLP-BE185D?style=for-the-badge&logoColor=white&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/RAG-DB2777?style=for-the-badge&logoColor=white&labelColor=0D1117" />
+</p>
+
+<h4 align="center">── Data & Visualization ──</h4>
+<p align="center">
+  <img src="https://img.shields.io/badge/NumPy-BE185D?style=for-the-badge&logo=numpy&logoColor=white&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Pandas-DB2777?style=for-the-badge&logo=pandas&logoColor=white&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/spaCy-9D174D?style=for-the-badge&logo=spacy&logoColor=white&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Streamlit-DB2777?style=for-the-badge&logo=streamlit&logoColor=white&labelColor=0D1117" />
+</p>
+
+<h4 align="center">── Tooling ──</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,latex&theme=dark&perline=6" />
+</p>
+
+<br/>
+
+---
+
+<br/>
+
+## 〔 03 〕&nbsp; AI / ML Expertise Matrix
 
 <div align="center">
 
-### 🔤 Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+<!-- Adjust the bars to match your own comfort level -->
 
-### 🤖 AI / ML / Vision
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![GenAI](https://img.shields.io/badge/Generative_AI-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-
-### ⚙️ DevOps & Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+| Domain | Proficiency | Stack / Details |
+|:---|:---:|:---|
+| 🛡️ ML for Cybersecurity | `████████░░` Proficient | Intrusion detection · Fraud scoring · Scam-message classification |
+| 🌲 Supervised Learning | `████████░░` Proficient | Logistic Regression · Decision Tree · Random Forest · SVM |
+| 📊 Model Evaluation | `████████░░` Proficient | Recall-focused evaluation · False-negative analysis · Confusion matrices |
+| 🚀 ML API Serving | `███████░░░` Comfortable | FastAPI microservices · REST · Streamlit dashboards |
+| 💬 NLP | `███████░░░` Comfortable | TF-IDF · spaCy NER · Text classification |
+| 🔗 RAG & Knowledge Graphs | `██████░░░░` Learning | Evidence-aware retrieval · networkx KG · RAGAS evaluation |
+| 🧠 Explainability (XAI) | `██████░░░░` Learning | SHAP · Explainable risk scores |
+| 🤖 Transformers | `█████░░░░░` Exploring | DistilBERT fine-tuning · Complaint classification |
 
 </div>
 
+<br/>
+
 ---
 
-## 🧠 Skill Radar
+<br/>
+
+## 〔 04 〕&nbsp; Projects
+
+<br/>
+
+### ▌ In Development
+
+<br/>
+
+<details open>
+<summary>
+  <b>🟡 BUILDING &nbsp;|&nbsp; Evidence-Aware RAG Forensics &nbsp;—&nbsp; Cybercrime Investigation Framework &nbsp;〔 Research Project 〕</b>
+</summary>
+
+<br/>
+
+> An evidence-aware retrieval-augmented generation framework for automated cybercrime investigation and digital evidence correlation. Built as a two-person team project, following a 16-week roadmap from setup through evaluation, paper writing and patent exploration.
+
+<br/>
 
 <div align="center">
 
-| Skill | Level |
+| Attribute | Details |
 |:---|:---|
-| 🐍 Python | `████████████████████` 95% |
-| 🤖 Machine Learning | `███████████████████░` 90% |
-| 🧠 Deep Learning (CNN / LSTM) | `██████████████████░░` 85% |
-| ✨ Generative AI / Prompt Engineering | `██████████████████░░` 85% |
-| 👁️ Computer Vision (OpenCV) | `█████████████████░░░` 80% |
-| 🔥 TensorFlow / Keras | `█████████████████░░░` 80% |
-| 🌐 Web Development (HTML/CSS/JS) | `████████████████░░░░` 75% |
-| ☕ Java / C / DSA | `██████████████░░░░░░` 65% |
+| **Status** | 🟡 In progress — Week 3 of a 16-week roadmap |
+| **Stack** | Python · spaCy · networkx · RAG · RAGAS |
+| **Core Features** | Knowledge-graph builder with NER · Evidence correlation · Graph-guided retrieval |
+| **Goal** | Research paper + evidence-scoring mechanism |
+| **Repository** | [github.com/mahakyadav13-code/evidence-aware-rag-forensics](https://github.com/mahakyadav13-code/evidence-aware-rag-forensics) |
 
 </div>
 
+<br/>
+
+</details>
+
 ---
 
-## 🚀 Featured Projects
+<details open>
+<summary>
+  <b>🟡 BUILDING &nbsp;|&nbsp; CyberShield &nbsp;—&nbsp; AI-Assisted Cyber Fraud Prevention &nbsp;〔 Final Year Project 〕</b>
+</summary>
+
+<br/>
+
+> An AI-assisted web app that helps people recognise scams and organise evidence after a cyber fraud incident, with clear guidance on official reporting.
+
+<br/>
 
 <div align="center">
 
-| 🔬 Project | 📝 Description | 🛠️ Stack |
-|:---:|:---|:---|
-| 🌾 **Kisan Salahkar – AI & IoT Smart Agriculture Advisory System** | Led Team SEVA to build a smart farming solution integrating soil moisture, temperature & humidity monitoring with AI recommendations and a real-time dashboard — Rank 1 in Innovative Bharat Hackathon screening | Python · AI · IoT · Sensors · Data Analytics |
-| 🚗 **Driver Fatigue Detection System** | Real-time drowsiness monitoring system using CNN and LSTM models with computer vision-based facial feature analysis to improve driver safety | Python · CNN · LSTM · OpenCV · TensorFlow |
+| Attribute | Details |
+|:---|:---|
+| **Stack** | React · Node.js · Express · MongoDB · Python FastAPI · scikit-learn |
+| **Core Features** | Auth & role-based access · Message & URL risk checker · Evidence organiser with timeline · AI incident summary · Official reporting guide |
+| **AI Layer** | TF-IDF + Logistic Regression / SVM scam-message classifier |
+| **Architecture** | React frontend · Express REST API · FastAPI ML microservice |
 
 </div>
 
+<br/>
+
+</details>
+
 ---
 
-## 💼 Experience Timeline
+<details>
+<summary>
+  <b>🟡 PLANNING &nbsp;|&nbsp; RazorSecure &nbsp;—&nbsp; Real-Time Payment Fraud Detection &nbsp;〔 Roadmap Stage 〕</b>
+</summary>
 
+<br/>
+
+> An AI fraud detection and risk-scoring engine for online payments, with explainable decisions for every flagged transaction.
+
+<br/>
+
+<div align="center">
+
+| Attribute | Details |
+|:---|:---|
+| **Stack** | React · Node.js · Express · Python ML microservice |
+| **AI Layer** | Isolation Forest · XGBoost · SHAP explainability |
+| **Plan** | 16-week build roadmap: setup → ML → architecture → implementation → evaluation → paper |
+
+</div>
+
+<br/>
+
+</details>
+
+---
+
+<details>
+<summary>
+  <b>🟡 BUILDING &nbsp;|&nbsp; Sakhi &nbsp;—&nbsp; Women-Focused Schemes & Safety Platform</b>
+</summary>
+
+<br/>
+
+> A platform combining government scheme discovery with safety and emergency features for women.
+
+<br/>
+
+<div align="center">
+
+| Attribute | Details |
+|:---|:---|
+| **Stack** | Java Spring Boot · Python FastAPI |
+| **AI Layer** | Scheme eligibility recommender · Fine-tuned DistilBERT complaint classifier · RAG pipeline |
+
+</div>
+
+<br/>
+
+</details>
+
+<br/>
+
+### ▌ Completed Projects
+
+<br/>
+
+<details>
+<summary><b>✅ ML-Based Intrusion Detection System &nbsp;—&nbsp; Cybersecurity Internship Project</b></summary>
+<br/>
+
+> A machine-learning intrusion detection system built during a cybersecurity internship at CodeC Technologies, with a dark-themed Streamlit dashboard for analysing network traffic from CSV files.
+
+<br/>
+
+<div align="center">
+
+| Attribute | Details |
+|:---|:---|
+| **Stack** | Python · scikit-learn · Joblib · Streamlit |
+| **Models** | Logistic Regression · Decision Tree · Random Forest, compared with a focus on recall and false negatives |
+| **Data** | CIC-IDS2017 / UNSW-NB15 style network-flow datasets |
+| **Features** | CSV traffic analysis dashboard · Saved model + preprocessing pipeline · Unit tests |
+| **Repository** | [github.com/mahakyadav13-code/ML-Based-Intrusion-Detection-System](https://github.com/mahakyadav13-code/ML-Based-Intrusion-Detection-System) |
+
+</div>
+
+<br/>
+</details>
+
+---
+
+<details>
+<summary><b>✅ Language Translation Tool &nbsp;—&nbsp; CodeAlpha AI Internship</b></summary>
+<br/>
+
+> A multilingual translation tool for Indian languages built using the Bhashini API as part of the CodeAlpha AI internship.
+
+<br/>
+
+<div align="center">
+
+| Attribute | Details |
+|:---|:---|
+| **Stack** | Python · Bhashini API |
+| **Context** | CodeAlpha AI Internship, Aug 2026 |
+| **Other tasks** | FAQ chatbot · AI music generation |
+
+</div>
+
+<br/>
+</details>
+
+<br/>
+
+---
+
+<br/>
+
+## 〔 05 〕&nbsp; Research & Publications
+
+<br/>
+
+<table>
+<tr>
+<td>
+
+**📖 Book Chapter: Wiley / Scrivener Edited Volume**<br/>
+*"Integrated Perception, Planning, and Control for Autonomous and Connected Vehicles: V2X Communication and Emerging Technologies"*
+
+- Co-authored with **Mrs. Surabhi Purwar** (corresponding author)
+- Covers the perception–planning–control pipeline with MPC, LQR, POMDP, Pure Pursuit and Stanley controller formulations
+- Typeset in **LaTeX** with TikZ vector figures
+
+**🔬 In Progress:** evidence-aware RAG framework for cybercrime investigation (paper planned)
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+---
+
+<br/>
+
+## 〔 06 〕&nbsp; Experience
+
+<br/>
+
+<table>
+<tr>
+<td>
+
+**🛡️ Cybersecurity Intern**<br/>
+**CodeC Technologies**
+
+- Built an ML-based intrusion detection system with a Streamlit analysis dashboard
+- Compared Logistic Regression, Decision Tree and Random Forest with emphasis on recall
+
+</td>
+</tr>
+<tr>
+<td>
+
+**🤖 AI Intern**<br/>
+**CodeAlpha** &nbsp;·&nbsp; `Aug 2026`
+
+- Delivered a language translation tool using the Bhashini API
+- Worked on an FAQ chatbot and an AI music generation task
+
+</td>
+</tr>
+</table>
+
+<p>
+  <img src="https://img.shields.io/badge/Python-BE185D?style=flat-square&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/scikit--learn-DB2777?style=flat-square&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Streamlit-9D174D?style=flat-square&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/NLP-BE185D?style=flat-square&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Cybersecurity-DB2777?style=flat-square&labelColor=0D1117" />
+</p>
+
+<br/>
+
+---
+
+<br/>
+
+## 〔 07 〕&nbsp; Certifications
+
+<br/>
+
+<div align="center">
+
+<!-- Fill in your real certificates, one row each -->
+
+| Provider | Certification | Date |
+|:---:|:---|:---:|
+| <img src="https://img.shields.io/badge/CodeAlpha-BE185D?style=flat-square&logoColor=white" /> | AI Internship Certificate | Aug 2026 |
+| <img src="https://img.shields.io/badge/CodeC-DB2777?style=flat-square&logoColor=white" /> | Cybersecurity Internship Certificate | YYYY |
+| <img src="https://img.shields.io/badge/Provider-9D174D?style=flat-square&logoColor=white" /> | Your certification here | YYYY |
+
+</div>
+
+<br/>
+
+---
+
+<br/>
+
+## 〔 08 〕&nbsp; GitHub Analytics
+
+<br/>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mahakyadav13-code&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=F472B6&icon_color=DB2777&text_color=FBCFE8&rank_icon=github&include_all_commits=true" width="48%" />
+  &nbsp;
+  <img src="https://streak-stats.demolab.com?user=mahakyadav13-code&theme=radical&hide_border=true&background=0D1117&stroke=BE185D&ring=F472B6&fire=DB2777&currStreakLabel=FBCFE8&sideLabels=FBCFE8&dates=EC4899" width="48%" />
+</p>
+
+<br/>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahakyadav13-code&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=F472B6&text_color=FBCFE8&langs_count=8" width="45%" />
+</p>
+
+<br/>
+
+---
+
+<br/>
+
+## 〔 09 〕&nbsp; GitHub Trophies
+
+<br/>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=mahakyadav13-code&theme=discord&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" />
+</p>
+
+<br/>
+
+---
+
+<br/>
+
+## 〔 10 〕&nbsp; Contribution Activity
+
+<br/>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mahakyadav13-code&theme=react-dark&bg_color=0D1117&color=F472B6&line=BE185D&point=DB2777&area=true&area_color=9D174D&hide_border=true&from_date=2026-01-01" width="95%" />
+</p>
+
+<br/>
+
+---
+
+<br/>
+
+## 〔 11 〕&nbsp; Contribution Snake
+
+<br/>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mahakyadav13-code/mahakyadav13-code/output/github-contribution-grid-snake-dark.svg" />
+</p>
+
+<br/>
+
+---
+
+<br/>
+
+## 〔 12 〕&nbsp; Current Focus
+
+<br/>
+
+```yaml
+# ── What I'm working on right now ──────────────────────────────
+
+active_builds:
+  - name: Evidence-Aware RAG Forensics
+    status: "Week 3 of 16-week roadmap"
+    focus: Knowledge graphs · RAG evaluation · Evidence correlation
+
+  - name: CyberShield
+    status: "Final year project in progress"
+    focus: Scam classifier · Evidence timeline · Reporting guidance
+
+  - name: RazorSecure
+    status: "Planning with a 16-week roadmap"
+    focus: Isolation Forest · XGBoost · SHAP
+
+learning:
+  - RAG evaluation (RAGAS, faithfulness checks)
+  - Explainable ML with SHAP
+  - Transformer fine-tuning (DistilBERT)
+
+exploring:
+  - Research papers & patent filing
+  - AI-driven digital forensics
+
+open_to:
+  - AI/ML Engineering Internships & Roles
+  - Research collaboration
 ```
-2026 (Jan–Mar) ──▶ 🔵 Google Cloud Generative AI Virtual Intern @ EduSkills & Google Cloud
-                      8-week Generative AI journey · LLMs · Prompt Engineering · Vertex AI
 
-2025 (Jun–Aug) ──▶ 🟣 Frontend Developer Intern @ Kasper Infotech Pvt. Ltd.
-                      HTML · CSS · JavaScript · Responsive Web Design · UI Workflows
-
-2025 (Jun–Jul) ──▶ 🟢 AI & Generative AI Intern @ YBI Foundation
-                      Supervised & Unsupervised ML · Python · Pandas · NumPy
-                      Preprocessing · Feature Engineering
-```
+<br/>
 
 ---
 
-## 🏆 Achievements & Certifications
+<br/>
 
-<div align="center">
+## 〔 13 〕&nbsp; Connect
 
-| 🏅 | Certification / Achievement | Issuer | Year |
-|:---:|:---|:---|:---|
-| 🥇 | Claude Code 101 | Anthropic | 2026 |
-| 🥇 | Introduction to Artificial Intelligence | IBM | 2025 |
-| 🥇 | AWS Academy Machine Learning | Amazon Web Services | 2025 |
-| 🏆 | **Rank 1** — Online Screening Round, Innovative Bharat Hackathon | Sharda University | 2026 |
-| 🚀 | **Representative** — Sonipat Startup Summit 4.0 | AIC IIT Delhi | 2026 |
-| 🛰️ | **Participant** — Bharatiya Antariksh Hackathon 2025 (Team AstroYodha) | — | 2025 |
+<br/>
 
-</div>
+<p align="center">
+  <a href="mailto:YOUR-EMAIL@example.com">
+    <img src="https://img.shields.io/badge/Gmail-YOUR--EMAIL%40example.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=2a0a1a" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=2a0a1a" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/mahakyadav13-code" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-mahakyadav13--code-BE185D?style=for-the-badge&logo=github&logoColor=white&labelColor=2a0a1a" />
+  </a>
+</p>
 
----
-
-## 📊 LeetCode Stats
-
-<div align="center">
-  <img src="https://leetcard.jacoblin.cool/mahakyadav13?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" width="60%"/>
-</div>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=mahakyadav13-code&show_icons=true&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&border_color=38BDF8&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahakyadav13-code&layout=compact&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&border_color=38BDF8&langs_count=8"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=mahakyadav13-code&theme=tokyonight&background=0D1117&border=38BDF8&ring=38BDF8&fire=7DD3FC&currStreakLabel=38BDF8&sideLabels=38BDF8&dates=888" alt="GitHub Streak" width="60%"/>
-</div>
+<br/>
 
 ---
 
-## 🟦 Contribution Graph
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quote=Make%20it%20work%2C%20make%20it%20right%2C%20make%20it%20secure.&author=Mahak%20Yadav" />
+</p>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mahakyadav13-code&bg_color=0D1117&color=0EA5E9&line=0EA5E9&point=38BDF8&area=true&area_color=0EA5E9&hide_border=true&radius=8" width="100%" alt="Contribution Graph"/>
-</div>
-
----
-
-## 💡 Random Dev Quote
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote" width="80%"/>
-</div>
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mahak%20Yadav-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahak-yadav-59369a2a7/)
-[![GitHub](https://img.shields.io/badge/GitHub-mahakyadav13--code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mahakyadav13-code)
-[![LeetCode](https://img.shields.io/badge/LeetCode-mahakyadav13-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/mahakyadav13/)
-[![Email](https://img.shields.io/badge/Email-mahakyadav1309%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahakyadav1309@gmail.com)
-
-</div>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,18,24,30&height=120&section=footer&animation=twinkling" width="100%"/>
-  <sub>🔵 Built with 💙 — ⭐️ From <a href="https://github.com/mahakyadav13-code">Mahak Yadav</a> — Let's build intelligent systems together!</sub>
-</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%" />
+</p>

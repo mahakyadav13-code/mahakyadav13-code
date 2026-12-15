@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="./assets/banner.png" alt="Mahak Yadav" width="100%" />
+</p>
+
+<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=150&section=header&text=Mahak%20Yadav&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20RAG%20%26%20NLP%20%E2%80%A2%20Applied%20ML%20Systems&descAlignY=58&descSize=17&animation=fadeIn" width="100%" />
 </p>
 
@@ -23,7 +27,7 @@
     <img src="https://img.shields.io/badge/Gmail-Say%20Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=2a0a1a" />
   </a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID" target="_blank">
+  <a href="https://www.linkedin.com/in/mahak-yadav-59369a2a7/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=2a0a1a" />
   </a>
   &nbsp;
@@ -187,6 +191,14 @@ open_to:
 
 ## 〔 05 〕&nbsp; AI Projects
 
+<p align="center">
+  <a href="https://github.com/mahakyadav13-code/evidence-aware-rag-forensics"><img src="https://img.shields.io/badge/RAG%20Forensics-Repo-BE185D?style=for-the-badge&logo=github&labelColor=2a0a1a" /></a>
+  <a href="https://YOUR-LIVE-LINK"><img src="https://img.shields.io/badge/CyberShield-Live%20Demo-22c55e?style=for-the-badge&logo=vercel&labelColor=2a0a1a" /></a>
+  <a href="https://YOUR-LIVE-LINK"><img src="https://img.shields.io/badge/Sakhi-Live%20Demo-22c55e?style=for-the-badge&logo=vercel&labelColor=2a0a1a" /></a>
+  <a href="https://YOUR-STREAMLIT-LINK"><img src="https://img.shields.io/badge/ML%20IDS-Live%20Dashboard-22c55e?style=for-the-badge&logo=streamlit&labelColor=2a0a1a" /></a>
+  <a href="https://github.com/mahakyadav13-code/ML-Based-Intrusion-Detection-System"><img src="https://img.shields.io/badge/ML%20IDS-Repo-BE185D?style=for-the-badge&logo=github&labelColor=2a0a1a" /></a>
+</p>
+
 <br/>
 
 ### ▌ In Development
@@ -213,7 +225,8 @@ open_to:
 | **AI Layer** | NER-based knowledge-graph builder · Evidence correlation · Graph-guided retrieval |
 | **Evaluation** | RAGAS metrics shortlist · Faithfulness checks on the RAG demo |
 | **Goal** | Research paper + evidence-scoring mechanism |
-| **Repository** | [github.com/mahakyadav13-code/evidence-aware-rag-forensics](https://github.com/mahakyadav13-code/evidence-aware-rag-forensics) |
+| **📦 Repository** | [github.com/mahakyadav13-code/evidence-aware-rag-forensics](https://github.com/mahakyadav13-code/evidence-aware-rag-forensics) |
+| **🔗 Live Demo** | [**▶ Open Live App**](https://YOUR-LIVE-LINK) |
 
 </div>
 
@@ -241,6 +254,8 @@ open_to:
 | **Stack** | Java Spring Boot · Python FastAPI |
 | **AI Layer** | Learning-to-rank scheme eligibility recommender · Fine-tuned DistilBERT complaint classifier · RAG pipeline |
 | **Architecture** | Spring Boot backend with a FastAPI ML service |
+| **📦 Repository** | [github.com/mahakyadav13-code/YOUR-SAKHI-REPO](https://github.com/mahakyadav13-code/YOUR-SAKHI-REPO) |
+| **🔗 Live Demo** | [**▶ Open Live App**](https://YOUR-LIVE-LINK) |
 
 </div>
 
@@ -268,6 +283,8 @@ open_to:
 | **Stack** | React · Node.js · Express · Python ML microservice |
 | **AI Layer** | Isolation Forest (anomaly detection) · XGBoost (supervised scoring) · SHAP (explainability) |
 | **Plan** | 16-week roadmap: setup → ML → architecture → implementation → evaluation → paper |
+| **📦 Repository** | [github.com/mahakyadav13-code/YOUR-RAZORSECURE-REPO](https://github.com/mahakyadav13-code/YOUR-RAZORSECURE-REPO) |
+| **🔗 Live Demo** | [**▶ Open Live App**](https://YOUR-LIVE-LINK) |
 
 </div>
 
@@ -296,6 +313,8 @@ open_to:
 | **AI Layer** | TF-IDF + Logistic Regression / SVM scam-message classifier · AI-generated incident summaries |
 | **Core Features** | Message & URL risk checker · Evidence organiser with timeline · Official reporting guide · Role-based access |
 | **Architecture** | React frontend · Express REST API · FastAPI ML microservice |
+| **📦 Repository** | [github.com/mahakyadav13-code/YOUR-CYBERSHIELD-REPO](https://github.com/mahakyadav13-code/YOUR-CYBERSHIELD-REPO) |
+| **🔗 Live Demo** | [**▶ Open Live App**](https://YOUR-LIVE-LINK) |
 
 </div>
 
@@ -325,7 +344,8 @@ open_to:
 | **Models** | Logistic Regression · Decision Tree · Random Forest, compared with a focus on recall and false negatives |
 | **Data** | CIC-IDS2017 / UNSW-NB15 style network-flow datasets |
 | **Engineering** | Saved model + preprocessing pipeline · Unit tests · Architecture diagram · Open-source license |
-| **Repository** | [github.com/mahakyadav13-code/ML-Based-Intrusion-Detection-System](https://github.com/mahakyadav13-code/ML-Based-Intrusion-Detection-System) |
+| **📦 Repository** | [github.com/mahakyadav13-code/ML-Based-Intrusion-Detection-System](https://github.com/mahakyadav13-code/ML-Based-Intrusion-Detection-System) |
+| **🔗 Live Demo** | [**▶ Open Streamlit App**](https://YOUR-STREAMLIT-LINK) |
 
 </div>
 
@@ -349,6 +369,8 @@ open_to:
 | **Stack** | Python · Bhashini API |
 | **Context** | CodeAlpha AI Internship, Aug 2026 |
 | **Other tasks** | FAQ chatbot · AI music generation |
+| **📦 Repository** | [github.com/mahakyadav13-code/YOUR-TRANSLATION-REPO](https://github.com/mahakyadav13-code/YOUR-TRANSLATION-REPO) |
+| **🔗 Live Demo** | [**▶ Open Live App**](https://YOUR-LIVE-LINK) |
 
 </div>
 
@@ -431,7 +453,33 @@ open_to:
 
 <br/>
 
-## 〔 08 〕&nbsp; Certifications
+## 〔 08 〕&nbsp; Achievements
+
+<br/>
+
+<div align="center">
+
+<!-- Add more from your LinkedIn (hackathons, awards, certificates, talks), one row each -->
+
+| 🏆 Recognition | Details |
+|:---:|:---|
+| 📖 **Book Chapter Author** | Contributing author on a Wiley / Scrivener edited-volume chapter on autonomous & connected vehicles (V2X), co-authored with Mrs. Surabhi Purwar |
+| 🔬 **Research-Grade RAG Framework** | Building an evidence-aware RAG system for cybercrime investigation on a 16-week plan covering evaluation, paper writing and patent exploration |
+| 🛡️ **Shipped an ML IDS** | Delivered an ML intrusion detection system with a Streamlit dashboard, unit tests and documentation during the CodeC Technologies internship |
+| 🤖 **AI Internship Completed** | CodeAlpha AI internship (Aug 2026): translation tool, FAQ chatbot and AI music generation tasks |
+| 🎓 **Final Year AI Project** | CyberShield, an AI-assisted cyber fraud prevention platform with ML classifier, evidence timeline and reporting guidance |
+| 🧩 **Multi-Domain AI Portfolio** | AI projects across fraud detection, intrusion detection, digital forensics and social-impact tech |
+| ➕ **Add yours** | Hackathons · Awards · Certifications · Talks from your LinkedIn |
+
+</div>
+
+<br/>
+
+---
+
+<br/>
+
+## 〔 09 〕&nbsp; Certifications
 
 <br/>
 
@@ -453,7 +501,7 @@ open_to:
 
 <br/>
 
-## 〔 09 〕&nbsp; GitHub Analytics
+## 〔 10 〕&nbsp; GitHub Analytics
 
 <br/>
 
@@ -475,7 +523,7 @@ open_to:
 
 <br/>
 
-## 〔 10 〕&nbsp; GitHub Trophies
+## 〔 11 〕&nbsp; GitHub Trophies
 
 <br/>
 
@@ -489,7 +537,7 @@ open_to:
 
 <br/>
 
-## 〔 11 〕&nbsp; Contribution Activity
+## 〔 12 〕&nbsp; Contribution Activity
 
 <br/>
 
@@ -503,7 +551,7 @@ open_to:
 
 <br/>
 
-## 〔 12 〕&nbsp; Contribution Snake
+## 〔 13 〕&nbsp; Contribution Snake
 
 <br/>
 
@@ -517,7 +565,7 @@ open_to:
 
 <br/>
 
-## 〔 13 〕&nbsp; Current Focus
+## 〔 14 〕&nbsp; Current Focus
 
 <br/>
 
@@ -562,7 +610,7 @@ open_to:
 
 <br/>
 
-## 〔 14 〕&nbsp; Connect
+## 〔 15 〕&nbsp; Connect
 
 <br/>
 
@@ -572,7 +620,7 @@ open_to:
   </a>
 </p>
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID" target="_blank">
+  <a href="https://www.linkedin.com/in/mahak-yadav-59369a2a7/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=2a0a1a" />
   </a>
   &nbsp;

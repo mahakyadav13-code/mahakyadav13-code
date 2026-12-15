@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=140&section=header&text=Mahak%20Yadav&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%20%2F%20ML%20Engineer%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20Researcher&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=150&section=header&text=Mahak%20Yadav&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20RAG%20%26%20NLP%20%E2%80%A2%20Applied%20ML%20Systems&descAlignY=58&descSize=17&animation=fadeIn" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1200&color=F472B6&center=true&vCenter=true&width=750&lines=Building+AI-Powered+Cybersecurity+Systems;ML+Engineer+%7C+Researcher+%7C+Full+Stack+Builder;Turning+Data+into+Products+%F0%9F%8C%B8;IILM+University+%7C+B.Tech+CSE+(AI%2FML)+%7C+2027" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1200&color=F472B6&center=true&vCenter=true&width=800&lines=AI+Engineer+%7C+Building+Intelligent+Systems;RAG+%C2%B7+NLP+%C2%B7+Applied+ML+%C2%B7+Explainable+AI;From+Raw+Data+to+Deployed+Models+%F0%9F%9A%80;IILM+University+%7C+B.Tech+CSE+(AI%2FML)+%7C+2027" alt="Typing SVG" />
   </a>
 </p>
 
@@ -13,8 +13,9 @@
 <p align="center">
   <img src="https://img.shields.io/badge/B.Tech%20CSE%20(AI%2FML)-IILM%20University-BE185D?style=flat-square&logoColor=white&labelColor=2a0a1a" />
   <img src="https://img.shields.io/badge/Class%20of-2027-DB2777?style=flat-square&labelColor=2a0a1a" />
-  <img src="https://img.shields.io/badge/📍%20Greater%20Noida-Uttar%20Pradesh%2C%20India-9D174D?style=flat-square&labelColor=2a0a1a" />
-  <img src="https://img.shields.io/badge/Status-Open%20To%20Opportunities-22c55e?style=flat-square&labelColor=2a0a1a" />
+  <img src="https://img.shields.io/badge/Focus-AI%20Engineering-9D174D?style=flat-square&labelColor=2a0a1a" />
+  <img src="https://img.shields.io/badge/📍%20Greater%20Noida-India-9D174D?style=flat-square&labelColor=2a0a1a" />
+  <img src="https://img.shields.io/badge/Status-Open%20To%20AI%20Engineer%20Roles-22c55e?style=flat-square&labelColor=2a0a1a" />
 </p>
 
 <p align="center">
@@ -52,23 +53,27 @@
 ```yaml
 identity:
   name: Mahak Yadav
-  role: AI/ML Engineer & Cybersecurity Researcher
+  role: AI Engineer
   university: IILM University, Greater Noida
   degree: B.Tech CSE — AI/ML Specialization
   year: Final Year (Class of 2027)
-  location: Greater Noida, Uttar Pradesh, India
 
-focus:
-  - AI for cybersecurity (fraud, intrusion, forensics)
-  - End-to-end ML systems (train → serve → deploy)
-  - RAG pipelines & NLP
-  - Full stack web applications (React + Node + FastAPI)
+what_i_build:
+  - Retrieval-Augmented Generation (RAG) systems
+  - NLP & transformer-based classifiers
+  - Explainable ML scoring engines (fraud, intrusion)
+  - ML microservices (train → serve → evaluate)
+
+how_i_think:
+  - Evaluate before you ship (recall, faithfulness, RAGAS)
+  - Explain every prediction (SHAP)
+  - Ship models behind clean APIs (FastAPI)
+  - Document it, test it, make it reproducible
 
 open_to:
-  - AI/ML Engineering Internships & Roles
-  - Cybersecurity + ML Projects
-  - Research Collaboration
-  - Open Source Collaboration
+  - AI Engineer / ML Engineer Roles & Internships
+  - Applied AI Research Collaboration
+  - Open Source in RAG & NLP
 ```
 
 </td>
@@ -86,45 +91,46 @@ open_to:
 
 <br/>
 
-## 〔 02 〕&nbsp; Tech Arsenal
+## 〔 02 〕&nbsp; AI Engineering Toolkit
 
-<h4 align="center">── Languages ──</h4>
+<h4 align="center">── Core Language ──</h4>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,javascript,java,cpp,html,css&theme=dark&perline=6" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,javascript&theme=dark&perline=6" />
 </p>
 
-<h4 align="center">── Frontend ──</h4>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,tailwind&theme=dark&perline=6" />
-</p>
-
-<h4 align="center">── Backend & Databases ──</h4>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,spring,mongodb&theme=dark&perline=6" />
-</p>
-
-<h4 align="center">── AI / ML ──</h4>
+<h4 align="center">── Machine Learning ──</h4>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=sklearn&theme=dark&perline=6" />
   &nbsp;
-  <img src="https://img.shields.io/badge/Random%20Forest-BE185D?style=for-the-badge&logoColor=white&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/XGBoost-DB2777?style=for-the-badge&logoColor=white&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/SHAP-9D174D?style=for-the-badge&logoColor=white&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/NLP-BE185D?style=for-the-badge&logoColor=white&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/RAG-DB2777?style=for-the-badge&logoColor=white&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/XGBoost-BE185D?style=for-the-badge&logoColor=white&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Random%20Forest-DB2777?style=for-the-badge&logoColor=white&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Isolation%20Forest-9D174D?style=for-the-badge&logoColor=white&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/SVM-BE185D?style=for-the-badge&logoColor=white&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/SHAP-DB2777?style=for-the-badge&logoColor=white&labelColor=0D1117" />
 </p>
 
-<h4 align="center">── Data & Visualization ──</h4>
+<h4 align="center">── NLP, Transformers & RAG ──</h4>
+<p align="center">
+  <img src="https://img.shields.io/badge/spaCy-BE185D?style=for-the-badge&logo=spacy&logoColor=white&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/DistilBERT-DB2777?style=for-the-badge&logo=huggingface&logoColor=white&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/TF--IDF-9D174D?style=for-the-badge&logoColor=white&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/RAG-BE185D?style=for-the-badge&logoColor=white&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Knowledge%20Graphs-DB2777?style=for-the-badge&logoColor=white&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/RAGAS-9D174D?style=for-the-badge&logoColor=white&labelColor=0D1117" />
+</p>
+
+<h4 align="center">── Data & Serving ──</h4>
 <p align="center">
   <img src="https://img.shields.io/badge/NumPy-BE185D?style=for-the-badge&logo=numpy&logoColor=white&labelColor=0D1117" />
   <img src="https://img.shields.io/badge/Pandas-DB2777?style=for-the-badge&logo=pandas&logoColor=white&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/spaCy-9D174D?style=for-the-badge&logo=spacy&logoColor=white&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/Streamlit-DB2777?style=for-the-badge&logo=streamlit&logoColor=white&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Joblib-9D174D?style=for-the-badge&logoColor=white&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Streamlit-BE185D?style=for-the-badge&logo=streamlit&logoColor=white&labelColor=0D1117" />
+  <img src="https://skillicons.dev/icons?i=fastapi&theme=dark&perline=6" />
 </p>
 
-<h4 align="center">── Tooling ──</h4>
+<h4 align="center">── Product Layer & Tooling ──</h4>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,latex&theme=dark&perline=6" />
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,spring,mongodb,git,github,vscode,latex&theme=dark&perline=9" />
 </p>
 
 <br/>
@@ -141,14 +147,14 @@ open_to:
 
 | Domain | Proficiency | Stack / Details |
 |:---|:---:|:---|
-| 🛡️ ML for Cybersecurity | `████████░░` Proficient | Intrusion detection · Fraud scoring · Scam-message classification |
-| 🌲 Supervised Learning | `████████░░` Proficient | Logistic Regression · Decision Tree · Random Forest · SVM |
-| 📊 Model Evaluation | `████████░░` Proficient | Recall-focused evaluation · False-negative analysis · Confusion matrices |
-| 🚀 ML API Serving | `███████░░░` Comfortable | FastAPI microservices · REST · Streamlit dashboards |
-| 💬 NLP | `███████░░░` Comfortable | TF-IDF · spaCy NER · Text classification |
-| 🔗 RAG & Knowledge Graphs | `██████░░░░` Learning | Evidence-aware retrieval · networkx KG · RAGAS evaluation |
-| 🧠 Explainability (XAI) | `██████░░░░` Learning | SHAP · Explainable risk scores |
-| 🤖 Transformers | `█████░░░░░` Exploring | DistilBERT fine-tuning · Complaint classification |
+| 🔗 RAG & Knowledge Graphs | `████████░░` Proficient | Evidence-aware retrieval · spaCy NER → networkx graphs · RAGAS evaluation |
+| 💬 NLP & Text Classification | `████████░░` Proficient | TF-IDF · Logistic Regression / SVM · spaCy pipelines |
+| 🌲 Supervised Learning | `████████░░` Proficient | Logistic Regression · Decision Tree · Random Forest · XGBoost |
+| 📊 Model Evaluation | `████████░░` Proficient | Recall-first evaluation · False-negative analysis · Faithfulness checks |
+| 🚀 ML Serving | `███████░░░` Comfortable | FastAPI microservices · Joblib model persistence · Streamlit |
+| 🧠 Explainability (XAI) | `███████░░░` Comfortable | SHAP · Explainable risk scores |
+| 🤖 Transformers | `██████░░░░` Learning | DistilBERT fine-tuning · Complaint classification |
+| 🛰️ Anomaly Detection | `██████░░░░` Learning | Isolation Forest · Fraud / intrusion detection |
 
 </div>
 
@@ -158,7 +164,28 @@ open_to:
 
 <br/>
 
-## 〔 04 〕&nbsp; Projects
+## 〔 04 〕&nbsp; How I Build AI Systems
+
+```text
+ ┌──────────┐   ┌────────────┐   ┌──────────────┐   ┌─────────────┐   ┌──────────────┐
+ │  Data &  │ → │  Features  │ → │  Model /     │ → │  Evaluate   │ → │  Serve via   │
+ │  Problem │   │  & NER /   │   │  RAG         │   │  (recall,   │   │  FastAPI +   │
+ │  Framing │   │  Graphs    │   │  Pipeline    │   │  RAGAS,SHAP)│   │  Dashboard   │
+ └──────────┘   └────────────┘   └──────────────┘   └─────────────┘   └──────────────┘
+```
+
+- **Problem first:** start from the real-world risk (fraud, intrusion, cybercrime evidence), then choose the model.
+- **Measure what matters:** recall and false negatives for security models, faithfulness for RAG outputs.
+- **Explain it:** every risk score should come with a reason a human can read.
+- **Ship it:** saved models and preprocessing, an API in front, tests and docs around it.
+
+<br/>
+
+---
+
+<br/>
+
+## 〔 05 〕&nbsp; AI Projects
 
 <br/>
 
@@ -168,7 +195,7 @@ open_to:
 
 <details open>
 <summary>
-  <b>🟡 BUILDING &nbsp;|&nbsp; Evidence-Aware RAG Forensics &nbsp;—&nbsp; Cybercrime Investigation Framework &nbsp;〔 Research Project 〕</b>
+  <b>🟡 BUILDING &nbsp;|&nbsp; Evidence-Aware RAG Forensics &nbsp;—&nbsp; RAG for Cybercrime Investigation &nbsp;〔 Research Project 〕</b>
 </summary>
 
 <br/>
@@ -181,9 +208,10 @@ open_to:
 
 | Attribute | Details |
 |:---|:---|
-| **Status** | 🟡 In progress — Week 3 of a 16-week roadmap |
+| **Status** | 🟡 In progress, Week 3 of a 16-week roadmap |
 | **Stack** | Python · spaCy · networkx · RAG · RAGAS |
-| **Core Features** | Knowledge-graph builder with NER · Evidence correlation · Graph-guided retrieval |
+| **AI Layer** | NER-based knowledge-graph builder · Evidence correlation · Graph-guided retrieval |
+| **Evaluation** | RAGAS metrics shortlist · Faithfulness checks on the RAG demo |
 | **Goal** | Research paper + evidence-scoring mechanism |
 | **Repository** | [github.com/mahakyadav13-code/evidence-aware-rag-forensics](https://github.com/mahakyadav13-code/evidence-aware-rag-forensics) |
 
@@ -196,6 +224,60 @@ open_to:
 ---
 
 <details open>
+<summary>
+  <b>🟡 BUILDING &nbsp;|&nbsp; Sakhi &nbsp;—&nbsp; Multi-Model AI Platform for Women's Schemes & Safety</b>
+</summary>
+
+<br/>
+
+> A platform combining government scheme discovery with safety and emergency features for women, powered by three separate ML components.
+
+<br/>
+
+<div align="center">
+
+| Attribute | Details |
+|:---|:---|
+| **Stack** | Java Spring Boot · Python FastAPI |
+| **AI Layer** | Learning-to-rank scheme eligibility recommender · Fine-tuned DistilBERT complaint classifier · RAG pipeline |
+| **Architecture** | Spring Boot backend with a FastAPI ML service |
+
+</div>
+
+<br/>
+
+</details>
+
+---
+
+<details open>
+<summary>
+  <b>🟡 PLANNING &nbsp;|&nbsp; RazorSecure &nbsp;—&nbsp; Explainable Payment Fraud Detection &nbsp;〔 Roadmap Stage 〕</b>
+</summary>
+
+<br/>
+
+> A real-time AI fraud detection and risk-scoring engine for online payments, with an explanation for every flagged transaction.
+
+<br/>
+
+<div align="center">
+
+| Attribute | Details |
+|:---|:---|
+| **Stack** | React · Node.js · Express · Python ML microservice |
+| **AI Layer** | Isolation Forest (anomaly detection) · XGBoost (supervised scoring) · SHAP (explainability) |
+| **Plan** | 16-week roadmap: setup → ML → architecture → implementation → evaluation → paper |
+
+</div>
+
+<br/>
+
+</details>
+
+---
+
+<details>
 <summary>
   <b>🟡 BUILDING &nbsp;|&nbsp; CyberShield &nbsp;—&nbsp; AI-Assisted Cyber Fraud Prevention &nbsp;〔 Final Year Project 〕</b>
 </summary>
@@ -211,62 +293,9 @@ open_to:
 | Attribute | Details |
 |:---|:---|
 | **Stack** | React · Node.js · Express · MongoDB · Python FastAPI · scikit-learn |
-| **Core Features** | Auth & role-based access · Message & URL risk checker · Evidence organiser with timeline · AI incident summary · Official reporting guide |
-| **AI Layer** | TF-IDF + Logistic Regression / SVM scam-message classifier |
+| **AI Layer** | TF-IDF + Logistic Regression / SVM scam-message classifier · AI-generated incident summaries |
+| **Core Features** | Message & URL risk checker · Evidence organiser with timeline · Official reporting guide · Role-based access |
 | **Architecture** | React frontend · Express REST API · FastAPI ML microservice |
-
-</div>
-
-<br/>
-
-</details>
-
----
-
-<details>
-<summary>
-  <b>🟡 PLANNING &nbsp;|&nbsp; RazorSecure &nbsp;—&nbsp; Real-Time Payment Fraud Detection &nbsp;〔 Roadmap Stage 〕</b>
-</summary>
-
-<br/>
-
-> An AI fraud detection and risk-scoring engine for online payments, with explainable decisions for every flagged transaction.
-
-<br/>
-
-<div align="center">
-
-| Attribute | Details |
-|:---|:---|
-| **Stack** | React · Node.js · Express · Python ML microservice |
-| **AI Layer** | Isolation Forest · XGBoost · SHAP explainability |
-| **Plan** | 16-week build roadmap: setup → ML → architecture → implementation → evaluation → paper |
-
-</div>
-
-<br/>
-
-</details>
-
----
-
-<details>
-<summary>
-  <b>🟡 BUILDING &nbsp;|&nbsp; Sakhi &nbsp;—&nbsp; Women-Focused Schemes & Safety Platform</b>
-</summary>
-
-<br/>
-
-> A platform combining government scheme discovery with safety and emergency features for women.
-
-<br/>
-
-<div align="center">
-
-| Attribute | Details |
-|:---|:---|
-| **Stack** | Java Spring Boot · Python FastAPI |
-| **AI Layer** | Scheme eligibility recommender · Fine-tuned DistilBERT complaint classifier · RAG pipeline |
 
 </div>
 
@@ -295,7 +324,7 @@ open_to:
 | **Stack** | Python · scikit-learn · Joblib · Streamlit |
 | **Models** | Logistic Regression · Decision Tree · Random Forest, compared with a focus on recall and false negatives |
 | **Data** | CIC-IDS2017 / UNSW-NB15 style network-flow datasets |
-| **Features** | CSV traffic analysis dashboard · Saved model + preprocessing pipeline · Unit tests |
+| **Engineering** | Saved model + preprocessing pipeline · Unit tests · Architecture diagram · Open-source license |
 | **Repository** | [github.com/mahakyadav13-code/ML-Based-Intrusion-Detection-System](https://github.com/mahakyadav13-code/ML-Based-Intrusion-Detection-System) |
 
 </div>
@@ -332,7 +361,7 @@ open_to:
 
 <br/>
 
-## 〔 05 〕&nbsp; Research & Publications
+## 〔 06 〕&nbsp; Research & Publications
 
 <br/>
 
@@ -344,7 +373,7 @@ open_to:
 *"Integrated Perception, Planning, and Control for Autonomous and Connected Vehicles: V2X Communication and Emerging Technologies"*
 
 - Co-authored with **Mrs. Surabhi Purwar** (corresponding author)
-- Covers the perception–planning–control pipeline with MPC, LQR, POMDP, Pure Pursuit and Stanley controller formulations
+- Covers the perception–planning–control pipeline of autonomous vehicles, with MPC, LQR, POMDP, Pure Pursuit and Stanley controller formulations
 - Typeset in **LaTeX** with TikZ vector figures
 
 **🔬 In Progress:** evidence-aware RAG framework for cybercrime investigation (paper planned)
@@ -359,7 +388,7 @@ open_to:
 
 <br/>
 
-## 〔 06 〕&nbsp; Experience
+## 〔 07 〕&nbsp; Experience
 
 <br/>
 
@@ -367,7 +396,7 @@ open_to:
 <tr>
 <td>
 
-**🛡️ Cybersecurity Intern**<br/>
+**🛡️ Cybersecurity (ML) Intern**<br/>
 **CodeC Technologies**
 
 - Built an ML-based intrusion detection system with a Streamlit analysis dashboard
@@ -391,9 +420,9 @@ open_to:
 <p>
   <img src="https://img.shields.io/badge/Python-BE185D?style=flat-square&labelColor=0D1117" />
   <img src="https://img.shields.io/badge/scikit--learn-DB2777?style=flat-square&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/Streamlit-9D174D?style=flat-square&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/NLP-BE185D?style=flat-square&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/Cybersecurity-DB2777?style=flat-square&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/NLP-9D174D?style=flat-square&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Streamlit-BE185D?style=flat-square&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Model%20Evaluation-DB2777?style=flat-square&labelColor=0D1117" />
 </p>
 
 <br/>
@@ -402,7 +431,7 @@ open_to:
 
 <br/>
 
-## 〔 07 〕&nbsp; Certifications
+## 〔 08 〕&nbsp; Certifications
 
 <br/>
 
@@ -414,7 +443,7 @@ open_to:
 |:---:|:---|:---:|
 | <img src="https://img.shields.io/badge/CodeAlpha-BE185D?style=flat-square&logoColor=white" /> | AI Internship Certificate | Aug 2026 |
 | <img src="https://img.shields.io/badge/CodeC-DB2777?style=flat-square&logoColor=white" /> | Cybersecurity Internship Certificate | YYYY |
-| <img src="https://img.shields.io/badge/Provider-9D174D?style=flat-square&logoColor=white" /> | Your certification here | YYYY |
+| <img src="https://img.shields.io/badge/Provider-9D174D?style=flat-square&logoColor=white" /> | Your AI / ML certification here | YYYY |
 
 </div>
 
@@ -424,7 +453,7 @@ open_to:
 
 <br/>
 
-## 〔 08 〕&nbsp; GitHub Analytics
+## 〔 09 〕&nbsp; GitHub Analytics
 
 <br/>
 
@@ -446,7 +475,7 @@ open_to:
 
 <br/>
 
-## 〔 09 〕&nbsp; GitHub Trophies
+## 〔 10 〕&nbsp; GitHub Trophies
 
 <br/>
 
@@ -460,7 +489,7 @@ open_to:
 
 <br/>
 
-## 〔 10 〕&nbsp; Contribution Activity
+## 〔 11 〕&nbsp; Contribution Activity
 
 <br/>
 
@@ -474,7 +503,7 @@ open_to:
 
 <br/>
 
-## 〔 11 〕&nbsp; Contribution Snake
+## 〔 12 〕&nbsp; Contribution Snake
 
 <br/>
 
@@ -488,7 +517,7 @@ open_to:
 
 <br/>
 
-## 〔 12 〕&nbsp; Current Focus
+## 〔 13 〕&nbsp; Current Focus
 
 <br/>
 
@@ -500,9 +529,13 @@ active_builds:
     status: "Week 3 of 16-week roadmap"
     focus: Knowledge graphs · RAG evaluation · Evidence correlation
 
+  - name: Sakhi
+    status: "In development"
+    focus: Learning-to-rank · DistilBERT classifier · RAG pipeline
+
   - name: CyberShield
     status: "Final year project in progress"
-    focus: Scam classifier · Evidence timeline · Reporting guidance
+    focus: Scam classifier · Evidence timeline · AI incident summaries
 
   - name: RazorSecure
     status: "Planning with a 16-week roadmap"
@@ -510,16 +543,17 @@ active_builds:
 
 learning:
   - RAG evaluation (RAGAS, faithfulness checks)
-  - Explainable ML with SHAP
   - Transformer fine-tuning (DistilBERT)
+  - Explainable ML with SHAP
+  - Serving ML models as production-style microservices
 
 exploring:
   - Research papers & patent filing
   - AI-driven digital forensics
 
 open_to:
-  - AI/ML Engineering Internships & Roles
-  - Research collaboration
+  - AI Engineer / ML Engineer Roles & Internships
+  - Applied AI research collaboration
 ```
 
 <br/>
@@ -528,7 +562,7 @@ open_to:
 
 <br/>
 
-## 〔 13 〕&nbsp; Connect
+## 〔 14 〕&nbsp; Connect
 
 <br/>
 
@@ -552,7 +586,7 @@ open_to:
 ---
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quote=Make%20it%20work%2C%20make%20it%20right%2C%20make%20it%20secure.&author=Mahak%20Yadav" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quote=A%20model%20you%20can%27t%20evaluate%20or%20explain%20isn%27t%20ready%20to%20ship.&author=Mahak%20Yadav" />
 </p>
 
 <p align="center">
